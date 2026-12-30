@@ -1,0 +1,26 @@
+{
+  "seed": 20261229,
+  "random_frames": 60000,
+  "directed_frames": 263,
+  "total_frames": 60263,
+  "beats": 274360,
+  "valid_lane_bytes": 2006388,
+  "strict_beats": 1152,
+  "strict_passes": 256,
+  "status_counts": {
+    "PASS": 45192,
+    "MALFORMED": 3606,
+    "UNSUPPORTED": 2404,
+    "FILTERED": 9061
+  },
+  "emitted_by_type": {
+    "A": 5560,
+    "F": 5653,
+    "E": 5714,
+    "C": 5746,
+    "X": 5451,
+    "D": 5714,
+    "U": 5646,
+    "P": 5708
+  }
+}

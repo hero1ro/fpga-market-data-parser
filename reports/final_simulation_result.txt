@@ -1,0 +1,11 @@
+Final optimized RTL; Verilator 5.032 (Debian 5.032-1), seed 20261230
+80,000 randomized frames plus 263 directed frames.
+Python reference unit tests: 4/4 passed.
+SystemVerilog RTL lint: passed.
+PASS: 80263 frames, 365054 accepted 64-bit beats, 60044 bit-exact output events
+DISPOSITIONS: 80263 frame dispositions verified in order
+COUNTS: received=80263 emitted=60044 filtered=12146 unsupported=3276 malformed=4797
+LATENCY: 256 strict passes, min=3 cycles max=3 cycles
+THROUGHPUT: 1152 consecutive no-stall accepted beats (one per cycle)
+BACKPRESSURE: 3933 input stall cycles, 64111 output stall cycles
+RESET: stalled output and partial frame flushed successfully

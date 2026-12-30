@@ -1,0 +1,18 @@
+# Reproducible generated artifacts
+build/
+__pycache__/
+*.py[cod]
+.Xil/
+*.jou
+*.log
+*.wdb
+*.vcd
+*.fst
+*.dcp
+*.dmp
+*.str
+*.bak
+*.tmp
+.vscode/
+.DS_Store
+Thumbs.db

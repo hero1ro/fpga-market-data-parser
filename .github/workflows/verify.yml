@@ -1,0 +1,20 @@
+name: FPGA parser verification
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Verilator and compiler
+        run: sudo apt-get update && sudo apt-get install -y verilator build-essential
+      - name: Run reference tests, RTL lint, and randomized RTL simulation
+        run: make test
+      - name: Publish vector configuration
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: vector-metadata
+          path: build/vectors.json

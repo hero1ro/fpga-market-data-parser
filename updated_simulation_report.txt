@@ -1,0 +1,8 @@
+Optimized parser: Verilator test, 80000 randomized frames + 263 directed
+PASS: 80263 frames, 365054 accepted 64-bit beats, 60044 bit-exact output events
+DISPOSITIONS: 80263 frame dispositions verified in order
+COUNTS: received=80263 emitted=60044 filtered=12146 unsupported=3276 malformed=4797
+LATENCY: 256 strict passes, min=3 cycles max=3 cycles
+THROUGHPUT: 1152 consecutive no-stall accepted beats (one per cycle)
+BACKPRESSURE: 3799 input stall cycles, 64337 output stall cycles
+RESET: stalled output and partial frame flushed successfully

@@ -1,0 +1,7 @@
+part=xc7a100tcsg324-2
+period_ns=4.000
+setup_wns_ns=0.259
+hold_whs_ns=0.064
+context=registered-interface out-of-context benchmark; all register-to-register paths, not external board I/O
+benchmark_registers=2575
+timing=PASS

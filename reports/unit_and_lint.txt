@@ -1,0 +1,13 @@
+Final source: Python unit tests and RTL lint
+
+test_all_formats (test_reference.ReferenceTests.test_all_formats) ... ok
+test_frame_errors (test_reference.ReferenceTests.test_frame_errors) ... ok
+test_known_add (test_reference.ReferenceTests.test_known_add) ... ok
+test_long_frames_and_reset (test_reference.ReferenceTests.test_long_frames_and_reset) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.024s
+
+OK
+
+Verilator RTL lint: PASS (assertions enabled, no warnings)
